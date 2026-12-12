@@ -11,7 +11,9 @@
 
 </div>
 
-## 🛠️ Stack
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&color=BD93F9&center=true&vCenter=true&width=500&height=50&repeat=false&lines=Stack" alt="Stack" />
+</div>
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,django,fastapi,mysql,react,html,css,bootstrap,figma" alt="Python, Django, FastAPI, MySQL, React, HTML, CSS, Bootstrap e Figma" />
@@ -19,15 +21,21 @@
 
 
 <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&color=BD93F9&center=true&vCenter=true&width=500&height=50&repeat=false&lines=GitHub+em+n%C3%BAmeros" alt="GitHub em números" />
+</div>
 
-<img height="180" src="https://github-stats-extended.vercel.app/api?username=CarlaSilva-Dev&show_icons=true&theme=dracula&locale=pt-br&hide_border=true" alt="Estatísticas" />
-<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CarlaSilva-Dev&layout=compact&langs_count=8&theme=dracula&locale=pt-br&hide_border=true" alt="Linguagens" />
+<div align="center">
 
-<img src="https://streak-stats.demolab.com?user=CarlaSilva-Dev&theme=dracula&locale=pt_BR&hide_border=true" alt="Sequência de commits" />
+<img width="35%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CarlaSilva-Dev&theme=dracula" alt="Estatísticas" />
+<img width="35%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CarlaSilva-Dev&theme=dracula" alt="Linguagens mais usadas nos commits" />
+<img width="35%" src="https://streak-stats.demolab.com?user=CarlaSilva-Dev&theme=dracula&locale=pt_BR&hide_border=true&card_width=340&card_height=200" alt="Sequência de commits" />
+<img width="35%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CarlaSilva-Dev&theme=dracula&utcOffset=-3" alt="Horários mais produtivos" />
 
 </div>
 
-## 🐍 Contribuições
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&color=BD93F9&center=true&vCenter=true&width=500&height=50&repeat=false&lines=Contribui%C3%A7%C3%B5es" alt="Contribuições" />
+</div>
 
 <div align="center">
 <picture>
